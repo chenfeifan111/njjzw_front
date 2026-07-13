@@ -1,0 +1,162 @@
+.mini-program-promo {
+  margin-top: 2rem;
+  animation: fadeIn 1s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.promo-card {
+  background: white;
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+.promo-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.promo-title {
+  font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+.promo-description {
+  font-size: 1rem;
+  color: #666;
+}
+
+.qr-code-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+  border-radius: 15px;
+}
+
+.qr-code-placeholder {
+  width: 150px;
+  height: 150px;
+  background: white;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+.qr-code-placeholder::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: repeating-linear-gradient(
+    90deg,
+    #f0f0f0 0px,
+    #f0f0f0 10px,
+    white 10px,
+    white 20px
+  );
+  opacity: 0.5;
+}
+
+.qr-icon {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+  position: relative;
+  z-index: 1;
+}
+
+.qr-text {
+  font-size: 0.9rem;
+  color: #666;
+  font-weight: 600;
+  position: relative;
+  z-index: 1;
+}
+
+.scan-instruction {
+  text-align: center;
+}
+
+.instruction-text {
+  font-size: 1.2rem;
+  color: #333;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.instruction-subtext {
+  font-size: 1rem;
+  color: #666;
+}
+
+.features {
+  display: flex;
+  justify-content: space-around;
+  gap: 1rem;
+}
+
+.feature-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem;
+  background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.feature-item:hover {
+  transform: translateY(-5px);
+}
+
+.feature-icon {
+  font-size: 2rem;
+}
+
+.feature-text {
+  font-size: 0.9rem;
+  color: #333;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .promo-card {
+    padding: 1.5rem;
+  }
+  
+  .qr-code-section {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .qr-code-placeholder {
+    width: 120px;
+    height: 120px;
+  }
+  
+  .features {
+    flex-direction: column;
+  }
+}

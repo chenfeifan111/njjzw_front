@@ -1,0 +1,69 @@
+.promo-button {
+  position: fixed;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 1rem 0.8rem;
+  border-radius: 12px 0 0 12px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: -4px 4px 12px rgba(102, 126, 234, 0.4);
+  transition: all 0.3s ease;
+  z-index: 999;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+}
+
+.promo-button:hover {
+  padding-right: 1.2rem;
+  box-shadow: -6px 6px 20px rgba(102, 126, 234, 0.6);
+}
+
+.promo-button:active {
+  transform: translateY(-50%) scale(0.95);
+}
+
+.curtain-icon {
+  width: 28px;
+  height: 28px;
+  animation: curtainWave 2s ease-in-out infinite;
+}
+
+@keyframes curtainWave {
+  0%, 100% {
+    transform: scaleY(1);
+  }
+  50% {
+    transform: scaleY(0.95);
+  }
+}
+
+.promo-text {
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+}
+
+@media (max-width: 768px) {
+  .promo-button {
+    padding: 0.8rem 0.6rem;
+    top: 40%;
+  }
+  
+  .curtain-icon {
+    width: 24px;
+    height: 24px;
+  }
+  
+  .promo-text {
+    font-size: 0.8rem;
+  }
+}
